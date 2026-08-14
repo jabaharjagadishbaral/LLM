@@ -1,3 +1,5 @@
+#pip install requests
+
 import requests
 
 api_key = ""
